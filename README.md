@@ -457,6 +457,17 @@ Key enhancements over go-ethereum:
 
 
 [<img src="https://avatars0.githubusercontent.com/u/20126597?s=200&v=4" align="right" width="80">](https://github.com/iotaledger)  
+### [RustChain](https://github.com/Scottcjn/Rustchain)
+
+**RustChain** is the first Proof-of-Antiquity blockchain designed to reward physical hardware diversity. By using specialized hardware fingerprinting (6-check attestation), it incentivizes the use of vintage silicon (PowerPC G4/G5, 68K, SPARC, POWER8) over modern GPU farms. 
+
+Features include a native AI agent economy (RIP-302) with hardware-anchored wallets and trustless job escrow, making it the primary payment rail for autonomous agentic workflows.
+
+- [Website](https://rustchain.org)
+- [GitHub](https://github.com/Scottcjn/Rustchain)
+- [Node Health](https://50.28.86.131/health)
+- [Block Explorer](https://50.28.86.131/explorer)
+
 ### IOTA  
 
 
