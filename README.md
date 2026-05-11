@@ -22,7 +22,7 @@ The blockchain is an incorruptible digital ledger of economic transactions that 
       - [Hyperledger](#hyperledger)
       - [XuperChain](#xuperchain)
       - [FISCO-BCOS](#fisco-bcos)
-  - [Releated Tools](#releated-tools)
+  - [Related Tools](#related-tools)
     - [Solidity](#solidity)
     - [truffle](#truffle)
     - [web3.js](#web3js)
@@ -337,11 +337,11 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
     +   [Java SDK](https://github.com/xuperchain/xuper-python-sdk)
     +   [Python SDK](https://github.com/xuperchain/xuper-python-sdk)
 +   [Detailed FAQs](https://xuperchain.readthedocs.io/zh/latest/FAQs.html)
-+   [Comparation with Fabric and Ethereum](https://github.com/xuperchain/xuperchain/wiki/%E9%99%84-%E8%AF%84%E6%B5%8B%E6%95%B0%E6%8D%AE%E5%AF%B9%E6%AF%94)
++   [Comparison with Fabric and Ethereum](https://github.com/xuperchain/xuperchain/wiki/%E9%99%84-%E8%AF%84%E6%B5%8B%E6%95%B0%E6%8D%AE%E5%AF%B9%E6%AF%94)
 
 #### [FISCO-BCOS](https://github.com/FISCO-BCOS/Wiki)
 
-## Releated Tools
+## Related Tools
 
 ### Solidity
 -   [doc](https://solidity.readthedocs.io/en/develop/index.html) / [Chinese version](https://solidity-cn.readthedocs.io/zh/develop/)
@@ -381,7 +381,7 @@ These apps run on a custom built **blockchain, an enormously powerful shared glo
 -   [**JavaScript**: _Creating a blockchain with JavaScript_](https://github.com/SavjeeTutorials/SavjeeCoin)
 -   [**JavaScript**: _How To Launch Your Own Production-Ready Cryptocurrency_](https://hackernoon.com/how-to-launch-your-own-production-ready-cryptocurrency-ab97cb773371)
 -   [**JavaScript**: _Learn & Build a JavaScript Blockchain_](https://medium.com/digital-alchemy-holdings/learn-build-a-javascript-blockchain-part-1-ca61c285821e)
--   [**JavaScript**: _Node.js Blockchain Imlementation: BrewChain: Chain+WebSockets+HTTP Server_](http://www.darrenbeck.co.uk/blockchain/nodejs/nodejscrypto/)
+-   [**JavaScript**: _Node.js Blockchain Implementation: BrewChain: Chain+WebSockets+HTTP Server_](http://www.darrenbeck.co.uk/blockchain/nodejs/nodejscrypto/)
 -   [**JavaScript**: _Writing a tiny blockchain in JavaScript_](https://www.savjee.be/2017/07/Writing-tiny-blockchain-in-JavaScript/)
     -   [_Part 1: Implementing a basic blockchain_](https://www.savjee.be/2017/07/Writing-tiny-blockchain-in-JavaScript/)
     -   [_Part 2: Implementing proof-of-work_](https://www.savjee.be/2017/09/Implementing-proof-of-work-javascript-blockchain/)
@@ -452,7 +452,7 @@ Key enhancements over go-ethereum:
 + [**How to get started**](https://github.com/monero-project/monero#compiling-monero-from-source)
 + [**Roadmap**](https://www.getmonero.org/resources/roadmap/)
 + [**What is Monero? Most Comprehensive Guide**](https://blockgeeks.com/guides/monero/) / [Chinese version](https://github.com/liuchengxu/blockchain-tutorial/blob/master/content/monero/what-is-monero.md)
-+ [**More resouces**](./Extension/monero.md)
++ [**More resources**](./Extension/monero.md)
 
 
 
@@ -478,7 +478,7 @@ Key enhancements over go-ethereum:
 +   [**How to get started**](https://github.com/iotaledger/iri#how-to-get-started)   
 +   [**Roadmap**](https://www.iota.org/research/roadmap)
 +   [**IOTA Transactions, Confirmation and Consensus**](https://github.com/noneymous/iota-consensus-presentation) / [Chinese version](https://github.com/liuchengxu/blockchain-tutorial/blob/master/content/iota/iota_consensus_v1.0.md)
-+   [**More resouces**](./Extension/iota.md)  
++   [**More resources**](./Extension/iota.md)
 
 
 [<img src="https://static.eos.io/images/Landing/SectionTokenSale/eos_spinning_logo.gif" align="right" width="80">](https://github.com/EOSIO/eos)  
@@ -515,7 +515,7 @@ Key enhancements over go-ethereum:
 ![]()   
 
 + [**Roadmap**](https://github.com/ipfs/roadmap)
-+ [**More resouces**](./Extension/ipfs.md)  
++ [**More resources**](./Extension/ipfs.md)
 
 #### [Filecoin](https://filecoin.io/)
 - [White paper](https://filecoin.io/filecoin.pdf) / [Chinese version](http://chainx.org/paper/index/index/id/13.html)
