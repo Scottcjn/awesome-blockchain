@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/src/basic_chain/js"
+    schedule:
+      interval: "weekly"
